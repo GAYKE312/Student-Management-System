@@ -74,3 +74,7 @@ LinkedIn: https://linkedin.com/in/hemant-bhagawan-gayake-666472405
 ---
 
 If you find this project useful, feel free to explore the repository.
+
+## Project Screenshot
+
+![Student Management System Dashboard](Screenshot%202026-12-09%20134157.png)
